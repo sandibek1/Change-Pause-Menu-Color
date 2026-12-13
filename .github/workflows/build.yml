@@ -21,4 +21,4 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: geode-sdk/build@menu
+      - uses: geode-sdk/build@v4

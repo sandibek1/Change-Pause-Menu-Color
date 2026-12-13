@@ -1,0 +1,24 @@
+{
+  "id": "sandibek1.pause-color",
+  "name": "Pause Color",
+  "version": "v1.0.0",
+  "description": "Change the pause menu background color",
+  "developer": "Blu3Balled",
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "repository": "https://github.com/sandibek1/Pause-Color",
+  "tags": ["utility", "interface", "customization"],
+  "settings": {
+    "pause-color": {
+      "name": "Pause Color",
+      "description": "Choose any color for pause background",
+      "type": "string",
+      "default": "Blue"
+    }
+  }
+}

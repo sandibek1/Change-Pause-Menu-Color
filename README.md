@@ -1,6 +1,6 @@
 # Change-Pause-Menu-Color
 A mod that allows you to change the pause color!
-#Credits
+# Credits
 Blu3Balled
-#Support 
+# Support 
 Telegram: @Buttercup_135
